@@ -1,0 +1,1 @@
+In this lab I learnt how to create and clone a github repository. I then wrote some semantic HTML and commited the files. I also learnt how to create and merge branches and finally deployed to GitHub Pages.
